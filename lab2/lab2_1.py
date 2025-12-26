@@ -1,0 +1,30 @@
+tuple = (1, 120, 3, 4, 57)
+print(tuple)
+maxT = max(tuple)
+minT = min(tuple)
+sumT = sum(tuple)
+avgT = sumT/(len(tuple))
+print(maxT)
+print(minT)
+print(sumT)
+print(avgT)
+
+listT = list(tuple)
+tupleSize = tuple.__sizeof__()
+listSize = listT.__sizeof__()
+print(tupleSize)
+print(listSize)
+if tupleSize < listSize: print("tupleSize is smaller")
+elif tupleSize > listSize: print("listSize is bigger")
+else: print("tupleSize = listSize")
+
+tuple_1 = (11, 12, 13, [10, 20, 30])
+list_1 = tuple_1[3]
+print(list_1[0])
+print(list_1[2])
+
+t1, t2, t3, t4 = tuple_1
+print(t1)
+print(t2)
+print(t3)
+print(t4)
